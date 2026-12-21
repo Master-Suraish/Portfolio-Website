@@ -1,0 +1,18 @@
+# Suraish Kirshan
+
+> MERN Full Stack Developer from Karachi, Pakistan. Builds business websites, full-stack web apps and real-time web systems with React, Node.js, Express, MongoDB and TypeScript. Available for remote jobs and freelance projects.
+
+## Portfolio
+- [Portfolio website](https://YOUR-DOMAIN.com/): projects, services, how I work, education and contact
+
+## Projects
+- Surligo: affiliate brand website, https://surligo.pages.dev/
+- MindCare AI: AI mental wellness companion built for the Alkhidmat x Alibaba AI Hackathon, https://github.com/Master-Suraish/MindCare-AI
+- FoodHub: full-stack restaurant web app, https://foodhub-sur.vercel.app/
+- BQICL: real-time cricket auction system (team project, I built the frontend), https://bqicl.onrender.com/
+- RedBlood: blood donation finder, https://master-suraish.github.io/WebWarp-ReactJS/React-Projects/Build-Folders/RedBlood.com-Build/index.html
+
+## Profiles
+- [LinkedIn](https://www.linkedin.com/in/suraish-kirshan)
+- [GitHub](https://github.com/Master-Suraish)
+- [X](https://x.com/SuraishKirshan)

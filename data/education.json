@@ -1,0 +1,66 @@
+{
+  "education": [
+    {
+      "title": "BSCS",
+      "place": "Virtual University of Pakistan",
+      "period": "2026 - 2030 (expected)",
+      "about": "Bachelor of Science in Computer Science (in progress)"
+    },
+    {
+      "title": "WebWease",
+      "place": "Bano Qabil",
+      "period": "Nov 2025 - Jan 2026",
+      "about": "Backend development with Node.js"
+    },
+    {
+      "title": "WebWarp",
+      "place": "Bano Qabil",
+      "period": "Jun 2025 - Sep 2025",
+      "about": "Frontend development with React"
+    },
+    {
+      "title": "WebWizard",
+      "place": "Bano Qabil",
+      "period": "Sep 2024 - Dec 2024",
+      "about": "Website development with HTML, CSS and JavaScript"
+    }
+  ],
+  "certificates": [
+    {
+      "title": "AI Hackathon Participation",
+      "issuedBy": "Alibaba Cloud AI Hackathon",
+      "date": "03 Oct 2026",
+      "image": "images/certificates/ai-hackathon-participation.jpg"
+    },
+    {
+      "title": "WebWease Provisional Certificate",
+      "issuedBy": "Bano Qabil",
+      "date": "04 May 2026",
+      "image": "images/certificates/webwease.jpg"
+    },
+    {
+      "title": "WebWarp Provisional Certificate",
+      "issuedBy": "Bano Qabil",
+      "date": "04 May 2026",
+      "image": "images/certificates/webwarp.jpg"
+    },
+    {
+      "title": "Digital Literacy",
+      "issuedBy": "Digiskills.pk",
+      "date": "20 Jul 2026",
+      "image": "images/certificates/digital-literacy.jpg"
+    },
+    {
+      "title": "Preparing for a successful tech career",
+      "issuedBy": "Fluxxion",
+      "date": "02 Nov 2025",
+      "image": "images/certificates/fluxxion-tech-career.jpg"
+    },
+    {
+      "title": "WebWizard",
+      "issuedBy": "Bano Qabil",
+      "date": "02 Jun 2025",
+      "image": "images/certificates/webwizard.jpg"
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "owner": {
+    "name": "Suraish Kirshan",
+    "jobTitle": "MERN Full Stack Developer",
+    "headline": "I build fast, modern websites and web apps.",
+    "intro": "I’m Suraish Kirshan, a MERN Full Stack Developer from Pakistan. I turn your idea into a working website or web app, with live demos and source code you can check.",
+    "photo": "images/my-picture.jpg",
+    "photoAlt": "Photo of Suraish Kirshan",
+    "heroBadges": ["MERN Stack", "Frontend", "Backend"],
+    "primaryButton": {
+      "label": "See my projects",
+      "target": "#projects"
+    },
+    "secondaryButton": {
+      "label": "Start a project",
+      "target": "#contact"
+    },
+    "heroCode": [
+      "const developer = {",
+      "  name: \"Suraish Kirshan\",",
+      "  role: \"MERN Full Stack Developer\",",
+      "  focus: [\"Frontend\", \"Backend\"],",
+      "  available: true,",
+      "};"
+    ]
+  },
+  "layout": {
+    "projectsSlider": true,
+    "reviewsSlider": false,
+    "slideSeconds": 3
+  },
+  "highlights": [
+    {
+      "value": "10+",
+      "label": "Projects built"
+    },
+    {
+      "value": "30+",
+      "label": "PCs tested our BQICL auction system live"
+    },
+    {
+      "value": "3",
+      "label": "Web development courses completed"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Surligo",
+      "tagline": "Affiliate Brand Website",
+      "summary": "Affiliate product website with search, category filters and 80 products. Products load from one JSON file, with a small admin page to add new ones.",
+      "technologies": ["HTML", "CSS", "JavaScript", "JSON"],
+      "image": "images/projects/surligo.jpg",
+      "liveUrl": "https://surligo.pages.dev/",
+      "codeUrl": ""
+    },
+    {
+      "name": "MindCare AI",
+      "tagline": "AI Mental Wellness Companion",
+      "summary": "AI journaling with mood insight, a supportive AI chat, a mood dashboard and 4 languages. Built for the Alkhidmat x Alibaba AI Hackathon.",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "MongoDB",
+        "Alibaba Qwen"
+      ],
+      "image": "images/projects/mindcare-ai.jpg",
+      "liveUrl": "",
+      "codeUrl": "https://github.com/Master-Suraish/MindCare-AI",
+      "label": "Hackathon project"
+    },
+    {
+      "name": "FoodHub",
+      "tagline": "Full-Stack Restaurant Web App",
+      "summary": "Separate Admin, User and Public dashboards, email verification, JWT login and automated email receipts.",
+      "technologies": ["TypeScript", "Node.js", "Express", "MongoDB"],
+      "image": "images/projects/foodhub.jpg",
+      "liveUrl": "https://foodhub-sur.vercel.app/",
+      "codeUrl": "https://github.com/Master-Suraish/FoodHub-Restaurant-Web-App"
+    },
+    {
+      "name": "BQICL",
+      "tagline": "Real-Time Cricket Auction System",
+      "summary": "Real-time cricket auction for the Bano Qabil Incubation tournament. Built by a team of 3 developers, and I built the frontend. Tested live on 30+ PCs with 4 teams bidding on players.",
+      "technologies": ["EJS", "JavaScript", "Node.js", "Express"],
+      "image": "images/projects/bqicl.jpg",
+      "liveUrl": "https://bqicl.onrender.com/",
+      "codeUrl": "https://github.com/Banoqabil-Incuabtion-Center/bqicl",
+      "label": "Team project"
+    },
+    {
+      "name": "RedBlood",
+      "tagline": "Blood Donation Finder",
+      "summary": "Mobile-first app that connects donors with seekers, with donor search and filtering.",
+      "technologies": ["React", "Tailwind CSS", "JavaScript"],
+      "image": "images/projects/redblood.jpg",
+      "liveUrl": "https://master-suraish.github.io/WebWarp-ReactJS/React-Projects/Build-Folders/RedBlood.com-Build/index.html",
+      "codeUrl": "https://github.com/Master-Suraish/WebWarp-ReactJS/tree/main/React-Projects/RedBlood.com"
+    }
+  ],
+  "moreProjects": {
+    "title": "More on GitHub",
+    "text": "Practice projects, course work and everything else I am building.",
+    "label": "github.com/Master-Suraish",
+    "url": "https://github.com/Master-Suraish"
+  },
+  "services": [
+    {
+      "title": "Business website with WhatsApp",
+      "text": "A fast website that works well on phones: Home, About, Services and Contact, with a WhatsApp button, your social media links, Google Maps and basic SEO.",
+      "example": "Surligo",
+      "exampleUrl": "https://surligo.pages.dev/"
+    },
+    {
+      "title": "Full-stack web apps",
+      "text": "Websites with user login, separate admin and user dashboards, a database and automatic emails, built with Node.js, Express, MongoDB and TypeScript.",
+      "example": "FoodHub",
+      "exampleUrl": "https://foodhub-sur.vercel.app/"
+    },
+    {
+      "title": "Real-time web systems",
+      "text": "Live screens for events where many people use one system together, like an auction. I built the frontend of one with a team of 3, and it was tested live on 30+ PCs.",
+      "example": "BQICL",
+      "exampleUrl": "https://bqicl.onrender.com/"
+    }
+  ],
+  "process": {
+    "steps": [
+      {
+        "title": "You tell me your idea",
+        "text": "What you need, who it is for, and any websites you like."
+      },
+      {
+        "title": "I send a plan",
+        "text": "What I will build and a delivery date. I only start after you agree."
+      },
+      {
+        "title": "I build and show progress",
+        "text": "You can see the work while I build it and ask for changes."
+      },
+      {
+        "title": "Launch and handover",
+        "text": "I put the website live and hand over the files with basic guidance."
+      }
+    ],
+    "note": "I give a delivery date only after I understand your project."
+  },
+  "skills": [
+    {
+      "groupName": "Frontend",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Tailwind CSS",
+        "Bootstrap"
+      ]
+    },
+    {
+      "groupName": "Backend",
+      "skills": [
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Mongoose",
+        "Zod",
+        "JWT",
+        "Bcrypt",
+        "Nodemailer",
+        "Cloudinary"
+      ]
+    },
+    {
+      "groupName": "Tools and testing",
+      "skills": ["Git", "GitHub", "VS Code", "Postman"]
+    }
+  ],
+  "reviews": [],
+  "about": {
+    "story": "I build real-world web applications while pursuing my BSCS degree, turning ideas into working web solutions with the MERN stack.",
+    "currentWork": "Mentorship intern at Bano Qabil Incubation Center",
+    "currentlyLearning": "backend architecture with Node.js and TypeScript",
+    "status": "Available for work",
+    "location": "Remote, worldwide",
+    "statusNote": "Open to remote jobs and freelance projects anywhere. For onsite work I am based in Karachi, Pakistan.",
+    "availabilityLine": ""
+  },
+  "faq": [
+    {
+      "question": "How long will my project take?",
+      "answer": "It depends on the size of the project. After you tell me what you need, I give you a delivery date. I only give a date once I understand the project."
+    },
+    {
+      "question": "What do I get in a simple website?",
+      "answer": "A website that works well on phones, with Home, About, Services and Contact sections, a WhatsApp button, your social media links, Google Maps (if you have a shop or office), basic SEO, and going live. The content stays fixed, so I make text and photo changes for you. There is no login, dashboard or database."
+    },
+    {
+      "question": "What do I get in a dynamic website with an admin dashboard?",
+      "answer": "Everything in the simple website, plus an admin login and a dashboard. From the dashboard you can add, edit and delete your content (like services or portfolio items) yourself, and it is saved in a database. It costs more and takes longer than a simple website. I tell you the price before I start."
+    },
+    {
+      "question": "How much does it cost?",
+      "answer": "You get one total price before I start. It includes my fee and, if you need them, the domain and hosting plan. We agree who buys the domain at the start, so there are no surprises later."
+    },
+    {
+      "question": "Can I ask for changes?",
+      "answer": "Yes. You can ask for changes to the agreed work as many times as you need until you are happy. A new page or a new feature is a new quote. If something I built stops working, I fix it for free."
+    },
+    {
+      "question": "What do I need to send you?",
+      "answer": "A short description of what you want and who it is for, plus any websites you like. If you have a logo, text or images, send those too."
+    },
+    {
+      "question": "Will my website work on phones?",
+      "answer": "Yes. I build every website to work on phones, tablets and computers."
+    },
+    {
+      "question": "Can I use AI to create a website?",
+      "answer": "Yes, but as an assistant. AI can help with ideas and text, but a real website still needs someone to plan it, test it, fix problems and put it live."
+    },
+    {
+      "question": "How can I pay you?",
+      "answer": "In Pakistan you can pay by bank transfer (including Raast), Easypaisa, JazzCash or SadaPay. International clients can pay through Payoneer. If we work through Fiverr or Upwork, the payment goes through that platform. We agree on the payment terms in writing before I start."
+    },
+    {
+      "question": "Can’t find the service you want?",
+      "answer": "Feel free to contact me. Guidance is free, so you can tell me what you need and I will tell you if I can help.",
+      "link": {
+        "label": "Go to contact",
+        "url": "#contact"
+      }
+    },
+    {
+      "question": "Didn’t find the answer to your question?",
+      "answer": "Reach out to me by email or on social media. You can find both in the Contact section below.",
+      "link": {
+        "label": "Go to contact",
+        "url": "#contact"
+      }
+    }
+  ],
+  "contact": {
+    "intro": "Have a website or web app to build? Send me a short message about it.",
+    "email": "sureshkamar3000@gmail.com",
+    "links": [
+      {
+        "label": "Resume (PDF)",
+        "url": "resume/Suraish_Kirshan_Resume.pdf"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/suraish-kirshan"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Master-Suraish"
+      },
+      {
+        "label": "X",
+        "url": "https://x.com/SuraishKirshan"
+      }
+    ],
+    "emailSubject": "Website project inquiry",
+    "emailHint": "Tell me what you need, your deadline and your budget, and I will get back to you.",
+    "whatsapp": {
+      "number": "",
+      "message": "Hi Suraish, I saw your portfolio and I want to talk."
+    }
+  },
+  "customService": {
+    "title": "Can’t find the service you want?",
+    "text": "Feel free to contact me. Guidance is free.",
+    "label": "Contact me",
+    "url": "#contact"
+  }
+}
