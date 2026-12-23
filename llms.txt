@@ -3,7 +3,7 @@
 > MERN Full Stack Developer from Karachi, Pakistan. Builds business websites, full-stack web apps and real-time web systems with React, Node.js, Express, MongoDB and TypeScript. Available for remote jobs and freelance projects.
 
 ## Portfolio
-- [Portfolio website](https://YOUR-DOMAIN.com/): projects, services, how I work, education and contact
+- [Portfolio website](https://suraishkirshan.me/): projects, services, how I work, education and contact
 
 ## Projects
 - Surligo: affiliate brand website, https://surligo.pages.dev/
